@@ -2,6 +2,10 @@
 
 A responsive React storefront and admin dashboard starter for Asphalt Clo. Built with React, Vite, React Router and custom CSS.
 
+## Live preview
+
+[View the ASPHALT CLO storefront on GitHub Pages](https://vishnu17-ui.github.io/asphalt-clo/).
+
 ## Phase 1 included
 - Responsive storefront homepage and navigation
 - Shop catalogue with category filters and sorting
