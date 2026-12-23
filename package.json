@@ -1,0 +1,7 @@
+{
+  "name": "asphalt-clo-platform",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": ["client"],
+  "scripts": {"dev": "npm run dev --workspace client", "build": "npm run build --workspace client", "preview": "npm run preview --workspace client" }
+}
